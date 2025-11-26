@@ -1,4 +1,4 @@
-package com.iiitb.inventory_management;
+package com.iiitb.inventorymanagement;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

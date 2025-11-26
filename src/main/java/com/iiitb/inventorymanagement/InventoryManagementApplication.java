@@ -1,4 +1,4 @@
-package com.iiitb.inventory_management;
+package com.iiitb.inventorymanagement;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,0 +1,617 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36mcom.iiitb:inventory-management[0;1m >-------------------[m
+[[1;34mINFO[m] [1mBuilding inventory-management 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:3.4.1:clean[m [1m(default-clean)[m @ [36minventory-management[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/joel/Desktop/IIITB/Software_Testing/inventory-management/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:resources[m [1m(default-resources)[m @ [36minventory-management[0;1m ---[m
+[[1;34mINFO[m] Copying 2 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:compile[m [1m(default-compile)[m @ [36minventory-management[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 26 source files with javac [debug parameters release 17] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:testResources[m [1m(default-testResources)[m @ [36minventory-management[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/joel/Desktop/IIITB/Software_Testing/inventory-management/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36minventory-management[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 7 source files with javac [debug parameters release 17] to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.5.4:test[m [1m(default-test)[m @ [36minventory-management[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.service.[1mOrderServiceTest[m
+10:23:16.553 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Cancelling order with ID: 1
+10:23:16.557 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Updating order status for ID: 1 to CANCELLED
+10:23:16.561 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Restoring stock for cancelled order: ORD-20251125120000-1234
+10:23:16.561 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Restored stock for product: Test Product, Quantity: 5
+10:23:16.562 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Order status updated successfully for ID: 1
+10:23:16.593 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Creating new order for customer: John Doe
+10:23:16.600 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Fetching orders with status: PENDING
+10:23:16.613 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Fetching order with ID: 999
+10:23:16.619 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Creating new order for customer: John Doe
+10:23:16.629 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Confirming order with ID: 1
+10:23:16.629 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Updating order status for ID: 1 to CONFIRMED
+10:23:16.629 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Order status updated successfully for ID: 1
+10:23:16.635 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Creating new order for customer: John Doe
+10:23:16.644 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Creating new order for customer: John Doe
+10:23:16.645 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+10:23:16.645 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Order created successfully with order number: ORD-20251125120000-1234, Total: 250.00
+10:23:16.650 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Creating new order for customer: John Doe
+10:23:16.656 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Updating order status for ID: 1 to PENDING
+10:23:16.668 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Creating new order for customer: John Doe
+10:23:16.672 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Fetching all orders
+10:23:16.678 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Fetching order with order number: ORD-20251125120000-1234
+10:23:16.682 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Fetching order with ID: 1
+10:23:16.691 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Updating order status for ID: 1 to CONFIRMED
+10:23:16.691 [main] INFO com.iiitb.inventorymanagement.service.OrderService -- Order status updated successfully for ID: 1
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m17[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.494 s -- in com.iiitb.inventorymanagement.service.[1mOrderServiceTest[m
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.service.[1mStockTransactionServiceTest[m
+10:23:16.772 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Fetching transaction with ID: 999
+10:23:16.776 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Fetching transactions for product ID: 1
+10:23:16.780 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Recording stock transaction for product ID: 1, Type: STOCK_IN, Quantity: 50
+10:23:16.781 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Stock transaction recorded successfully. Transaction ID: 1, New stock level: 150
+10:23:16.785 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Recording stock transaction for product ID: 1, Type: STOCK_IN, Quantity: -10
+10:23:16.789 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Fetching all transactions
+10:23:16.793 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Recording stock transaction for product ID: 999, Type: STOCK_IN, Quantity: 50
+10:23:16.797 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Fetching transaction with ID: 1
+10:23:16.801 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Recording stock transaction for product ID: 1, Type: STOCK_OUT, Quantity: 30
+10:23:16.801 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Stock transaction recorded successfully. Transaction ID: 1, New stock level: 70
+10:23:16.805 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Recording stock transaction for product ID: 1, Type: STOCK_IN, Quantity: 0
+10:23:16.810 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Fetching transactions by type: STOCK_IN
+10:23:16.814 [main] INFO com.iiitb.inventorymanagement.service.StockTransactionService -- Recording stock transaction for product ID: 1, Type: STOCK_OUT, Quantity: 50
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m11[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 s -- in com.iiitb.inventorymanagement.service.[1mStockTransactionServiceTest[m
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.service.[1mProductServiceTest[m
+10:23:16.828 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Creating new product with SKU: TEST-001
+10:23:16.829 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Product created successfully with ID: 1
+10:23:16.833 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Creating new product with SKU: TEST-001
+10:23:16.836 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching product with ID: 999
+10:23:16.843 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Adjusting stock for product ID: 1 by 50 (addition: false)
+10:23:16.847 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching products by category: Electronics
+10:23:16.851 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Updating product with ID: 1
+10:23:16.855 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Updating stock for product ID: 1 with quantity: 200
+10:23:16.856 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Stock updated successfully for product ID: 1
+10:23:16.859 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching all products
+10:23:16.862 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Updating product with ID: 1
+10:23:16.863 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Product updated successfully with ID: 1
+10:23:16.866 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Updating stock for product ID: 1 with quantity: -10
+10:23:16.869 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching product with ID: 1
+10:23:16.872 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Adjusting stock for product ID: 1 by 30 (addition: false)
+10:23:16.873 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Stock adjusted successfully for product ID: 1. New quantity: 70
+10:23:16.884 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Creating new product with SKU: TEST-001
+10:23:16.888 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Adjusting stock for product ID: 1 by 50 (addition: true)
+10:23:16.888 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Stock adjusted successfully for product ID: 1. New quantity: 150
+10:23:16.891 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Updating product with ID: 999
+10:23:16.895 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching products needing reorder
+10:23:16.898 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Creating new product with SKU: AB
+10:23:16.901 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Creating new product with SKU: TEST-001
+10:23:16.904 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching active products
+10:23:16.907 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Fetching product with SKU: TEST-001
+10:23:16.913 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Deleting product with ID: 1
+10:23:16.914 [main] INFO com.iiitb.inventorymanagement.service.ProductService -- Product marked as discontinued with ID: 1
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m26[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.092 s -- in com.iiitb.inventorymanagement.service.[1mProductServiceTest[m
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.controller.[1mOrderControllerIntegrationTest[m
+10:23:17.014 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.iiitb.inventorymanagement.controller.OrderControllerIntegrationTest]: OrderControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:23:17.136 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.iiitb.inventorymanagement.InventoryManagementApplication for test class com.iiitb.inventorymanagement.controller.OrderControllerIntegrationTest
+10:23:17.302 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.4.12)
+
+2025-11-26T10:23:17.575+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.OrderControllerIntegrationTest   : Starting OrderControllerIntegrationTest using Java 17.0.16 with PID 4743 (started by joel in /home/joel/Desktop/IIITB/Software_Testing/inventory-management)
+2025-11-26T10:23:17.576+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.OrderControllerIntegrationTest   : The following 1 profile is active: "test"
+2025-11-26T10:23:18.180+05:30  INFO 4743 --- [inventory-management] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-26T10:23:18.238+05:30  INFO 4743 --- [inventory-management] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 3 JPA repository interfaces.
+2025-11-26T10:23:18.570+05:30  INFO 4743 --- [inventory-management] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-26T10:23:18.624+05:30  INFO 4743 --- [inventory-management] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-11-26T10:23:18.657+05:30  INFO 4743 --- [inventory-management] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-26T10:23:18.762+05:30  INFO 4743 --- [inventory-management] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-26T10:23:18.789+05:30  INFO 4743 --- [inventory-management] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-26T10:23:18.962+05:30  INFO 4743 --- [inventory-management] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-11-26T10:23:18.964+05:30  INFO 4743 --- [inventory-management] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-26T10:23:18.989+05:30  WARN 4743 --- [inventory-management] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-26T10:23:19.010+05:30  INFO 4743 --- [inventory-management] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-26T10:23:19.770+05:30  INFO 4743 --- [inventory-management] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-26T10:23:19.783+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : drop table if exists order_items cascade 
+2025-11-26T10:23:19.787+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : drop table if exists orders cascade 
+2025-11-26T10:23:19.787+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : drop table if exists products cascade 
+2025-11-26T10:23:19.787+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : drop table if exists stock_transactions cascade 
+2025-11-26T10:23:19.792+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : create table order_items (quantity integer not null check (quantity>=1), subtotal numeric(10,2) not null, unit_price numeric(10,2) not null, id bigint generated by default as identity, order_id bigint not null, product_id bigint not null, primary key (id))
+2025-11-26T10:23:19.802+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : create table orders (total_amount numeric(10,2) not null, created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6) not null, customer_email varchar(255) not null, customer_name varchar(255) not null, order_number varchar(255) not null unique, status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','SHIPPED') not null, primary key (id))
+2025-11-26T10:23:19.805+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : create table products (price numeric(10,2) not null, quantity integer not null check (quantity>=0), reorder_level integer not null check (reorder_level>=0), created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6) not null, name varchar(100) not null unique, description varchar(500), category varchar(255) not null, sku varchar(255) not null unique, status enum ('ACTIVE','DISCONTINUED','INACTIVE') not null, primary key (id))
+2025-11-26T10:23:19.808+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : create table stock_transactions (quantity integer not null check (quantity>=1), id bigint generated by default as identity, product_id bigint not null, transaction_date timestamp(6) not null, notes varchar(500), performed_by varchar(255) not null, type enum ('ADJUSTMENT','RETURN','STOCK_IN','STOCK_OUT') not null, primary key (id))
+2025-11-26T10:23:19.809+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : alter table if exists order_items add constraint FKbioxgbv59vetrxe0ejfubep1w foreign key (order_id) references orders
+2025-11-26T10:23:19.819+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : alter table if exists order_items add constraint FKocimc7dtr037rh4ls4l95nlfi foreign key (product_id) references products
+2025-11-26T10:23:19.821+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : alter table if exists stock_transactions add constraint FK9qbjlda0gjdsmqn7bkhii6bb0 foreign key (product_id) references products
+2025-11-26T10:23:19.825+05:30  INFO 4743 --- [inventory-management] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26T10:23:20.093+05:30  INFO 4743 --- [inventory-management] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-26T10:23:20.844+05:30  WARN 4743 --- [inventory-management] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-26T10:23:21.135+05:30  INFO 4743 --- [inventory-management] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-26T10:23:21.207+05:30  INFO 4743 --- [inventory-management] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-26T10:23:21.207+05:30  INFO 4743 --- [inventory-management] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-26T10:23:21.208+05:30  INFO 4743 --- [inventory-management] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-11-26T10:23:21.237+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.OrderControllerIntegrationTest   : Started OrderControllerIntegrationTest in 3.944 seconds (process running for 6.779)
+2025-11-26T10:23:21.305+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.333+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.358+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.489+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.489+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.495+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.502+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.504+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.505+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-9288, Total: 250.00
+2025-11-26T10:23:21.525+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to get orders by status: PENDING
+2025-11-26T10:23:21.525+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Fetching orders with status: PENDING
+2025-11-26T10:23:21.545+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0 where o1_0.status=?
+2025-11-26T10:23:21.594+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.596+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.598+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.601+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.601+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.615+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.617+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.618+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.621+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.621+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.622+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.622+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.624+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.625+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-2654, Total: 250.00
+2025-11-26T10:23:21.628+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to confirm order with ID: 2
+2025-11-26T10:23:21.629+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Confirming order with ID: 2
+2025-11-26T10:23:21.629+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Updating order status for ID: 2 to CONFIRMED
+2025-11-26T10:23:21.630+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order status updated successfully for ID: 2
+2025-11-26T10:23:21.637+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.639+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.640+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.643+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.643+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.644+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.645+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.646+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.647+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-6578, Total: 250.00
+2025-11-26T10:23:21.651+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to get orders for customer email: john@example.com
+2025-11-26T10:23:21.652+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Fetching orders for customer email: john@example.com
+2025-11-26T10:23:21.654+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0 where o1_0.customer_email=?
+2025-11-26T10:23:21.671+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.673+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.674+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.677+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.677+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.678+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.679+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.680+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.681+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-4460, Total: 250.00
+2025-11-26T10:23:21.689+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.691+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.692+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.695+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.695+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.696+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.id=?
+2025-11-26T10:23:21.705+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.707+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.708+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.711+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to get order by ID: 999
+2025-11-26T10:23:21.711+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Fetching order with ID: 999
+2025-11-26T10:23:21.711+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0 where o1_0.id=?
+2025-11-26T10:23:21.719+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.721+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.723+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.725+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.725+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.726+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.727+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.728+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.729+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-8709, Total: 250.00
+2025-11-26T10:23:21.740+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to get all orders
+2025-11-26T10:23:21.740+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Fetching all orders
+2025-11-26T10:23:21.741+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.751+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.753+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.754+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.757+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.757+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.757+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.758+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.759+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.760+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-1796, Total: 250.00
+2025-11-26T10:23:21.762+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to get order by ID: 6
+2025-11-26T10:23:21.762+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Fetching order with ID: 6
+2025-11-26T10:23:21.772+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.774+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.776+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.778+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.778+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.779+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.780+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.781+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.782+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-2322, Total: 250.00
+2025-11-26T10:23:21.784+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to cancel order with ID: 7
+2025-11-26T10:23:21.784+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Cancelling order with ID: 7
+2025-11-26T10:23:21.784+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Updating order status for ID: 7 to CANCELLED
+2025-11-26T10:23:21.785+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Restoring stock for cancelled order: ORD-20251126102321-2322
+2025-11-26T10:23:21.785+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Restored stock for product: Test Product, Quantity: 5
+2025-11-26T10:23:21.785+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order status updated successfully for ID: 7
+2025-11-26T10:23:21.792+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.793+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.795+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.813+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select o1_0.id,o1_0.created_at,o1_0.customer_email,o1_0.customer_name,o1_0.order_number,o1_0.status,o1_0.total_amount,o1_0.updated_at from orders o1_0
+2025-11-26T10:23:21.815+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.816+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.819+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to create order for customer: John Doe
+2025-11-26T10:23:21.819+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Creating new order for customer: John Doe
+2025-11-26T10:23:21.819+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Added item to order - Product: Test Product, Quantity: 5, Subtotal: 250.00
+2025-11-26T10:23:21.820+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into orders (created_at,customer_email,customer_name,order_number,status,total_amount,updated_at,id) values (?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.821+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into order_items (order_id,product_id,quantity,subtotal,unit_price,id) values (?,?,?,?,?,default)
+2025-11-26T10:23:21.822+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order created successfully with order number: ORD-20251126102321-4674, Total: 250.00
+2025-11-26T10:23:21.825+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.OrderController         : REST request to update order status for ID: 8 to CONFIRMED
+2025-11-26T10:23:21.825+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Updating order status for ID: 8 to CONFIRMED
+2025-11-26T10:23:21.825+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.OrderService               : Order status updated successfully for ID: 8
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m12[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.905 s -- in com.iiitb.inventorymanagement.controller.[1mOrderControllerIntegrationTest[m
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.controller.[1mStockTransactionControllerIntegrationTest[m
+2025-11-26T10:23:21.832+05:30  INFO 4743 --- [inventory-management] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.iiitb.inventorymanagement.controller.StockTransactionControllerIntegrationTest]: StockTransactionControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-26T10:23:21.835+05:30  INFO 4743 --- [inventory-management] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.iiitb.inventorymanagement.InventoryManagementApplication for test class com.iiitb.inventorymanagement.controller.StockTransactionControllerIntegrationTest
+2025-11-26T10:23:21.842+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.845+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.846+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.856+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 13
+2025-11-26T10:23:21.856+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 13, Type: STOCK_IN, Quantity: 50
+2025-11-26T10:23:21.858+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into stock_transactions (notes,performed_by,product_id,quantity,transaction_date,type,id) values (?,?,?,?,?,?,default)
+2025-11-26T10:23:21.859+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Stock transaction recorded successfully. Transaction ID: 1, New stock level: 150
+2025-11-26T10:23:21.862+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to get transactions for product ID: 13
+2025-11-26T10:23:21.862+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Fetching transactions for product ID: 13
+2025-11-26T10:23:21.868+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : update products set category=?,description=?,name=?,price=?,quantity=?,reorder_level=?,sku=?,status=?,updated_at=? where id=?
+2025-11-26T10:23:21.872+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0 left join products p1_0 on p1_0.id=st1_0.product_id where p1_0.id=?
+2025-11-26T10:23:21.880+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.882+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.883+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.886+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 14
+2025-11-26T10:23:21.886+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 14, Type: STOCK_IN, Quantity: 50
+2025-11-26T10:23:21.887+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into stock_transactions (notes,performed_by,product_id,quantity,transaction_date,type,id) values (?,?,?,?,?,?,default)
+2025-11-26T10:23:21.888+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Stock transaction recorded successfully. Transaction ID: 2, New stock level: 150
+2025-11-26T10:23:21.895+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.897+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.898+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.901+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 15
+2025-11-26T10:23:21.901+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 15, Type: STOCK_OUT, Quantity: 50
+2025-11-26T10:23:21.908+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.910+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.911+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.914+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 16
+2025-11-26T10:23:21.914+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 16, Type: STOCK_IN, Quantity: 50
+2025-11-26T10:23:21.915+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into stock_transactions (notes,performed_by,product_id,quantity,transaction_date,type,id) values (?,?,?,?,?,?,default)
+2025-11-26T10:23:21.915+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Stock transaction recorded successfully. Transaction ID: 3, New stock level: 150
+2025-11-26T10:23:21.917+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to get all transactions
+2025-11-26T10:23:21.917+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Fetching all transactions
+2025-11-26T10:23:21.918+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.926+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.928+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.929+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.932+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 999
+2025-11-26T10:23:21.932+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 999, Type: STOCK_IN, Quantity: 50
+2025-11-26T10:23:21.932+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.id=?
+2025-11-26T10:23:21.940+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.942+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.943+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.945+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 18
+2025-11-26T10:23:21.946+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 18, Type: STOCK_OUT, Quantity: 30
+2025-11-26T10:23:21.946+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into stock_transactions (notes,performed_by,product_id,quantity,transaction_date,type,id) values (?,?,?,?,?,?,default)
+2025-11-26T10:23:21.947+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Stock transaction recorded successfully. Transaction ID: 4, New stock level: 70
+2025-11-26T10:23:21.954+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0
+2025-11-26T10:23:21.955+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.957+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.959+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to record stock transaction for product ID: 19
+2025-11-26T10:23:21.959+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Recording stock transaction for product ID: 19, Type: STOCK_IN, Quantity: 50
+2025-11-26T10:23:21.960+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into stock_transactions (notes,performed_by,product_id,quantity,transaction_date,type,id) values (?,?,?,?,?,?,default)
+2025-11-26T10:23:21.961+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Stock transaction recorded successfully. Transaction ID: 5, New stock level: 150
+2025-11-26T10:23:21.963+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.c.StockTransactionController       : REST request to get transactions by type: STOCK_IN
+2025-11-26T10:23:21.963+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.StockTransactionService    : Fetching transactions by type: STOCK_IN
+2025-11-26T10:23:21.964+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select st1_0.id,st1_0.notes,st1_0.performed_by,st1_0.product_id,st1_0.quantity,st1_0.transaction_date,st1_0.type from stock_transactions st1_0 where st1_0.type=?
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m7[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in com.iiitb.inventorymanagement.controller.[1mStockTransactionControllerIntegrationTest[m
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.controller.[1mProductControllerIntegrationTest[m
+2025-11-26T10:23:21.972+05:30  INFO 4743 --- [inventory-management] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.iiitb.inventorymanagement.controller.ProductControllerIntegrationTest]: ProductControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-26T10:23:21.974+05:30  INFO 4743 --- [inventory-management] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.iiitb.inventorymanagement.InventoryManagementApplication for test class com.iiitb.inventorymanagement.controller.ProductControllerIntegrationTest
+2025-11-26T10:23:21.978+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:21.989+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to create product: New Product
+2025-11-26T10:23:21.989+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Creating new product with SKU: NEW-001
+2025-11-26T10:23:21.992+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id from products p1_0 where p1_0.sku=? fetch first ? rows only
+2025-11-26T10:23:21.993+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:21.994+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Product created successfully with ID: 20
+2025-11-26T10:23:22.002+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.004+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.006+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to check stock availability for product ID: 21, quantity: 50
+2025-11-26T10:23:22.013+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.015+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.017+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get products by category: Electronics
+2025-11-26T10:23:22.017+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching products by category: Electronics
+2025-11-26T10:23:22.019+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.category=?
+2025-11-26T10:23:22.027+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.028+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.030+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to update stock for product ID: 23 to quantity: 200
+2025-11-26T10:23:22.030+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Updating stock for product ID: 23 with quantity: 200
+2025-11-26T10:23:22.030+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Stock updated successfully for product ID: 23
+2025-11-26T10:23:22.037+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.038+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get product by ID: 999
+2025-11-26T10:23:22.038+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching product with ID: 999
+2025-11-26T10:23:22.039+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.id=?
+2025-11-26T10:23:22.046+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.047+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.048+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.050+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get all products
+2025-11-26T10:23:22.050+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching all products
+2025-11-26T10:23:22.051+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.058+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.060+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.063+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to update product with ID: 26
+2025-11-26T10:23:22.063+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Updating product with ID: 26
+2025-11-26T10:23:22.064+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Product updated successfully with ID: 26
+2025-11-26T10:23:22.071+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.072+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.074+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to adjust stock for product ID: 27 by 50 (addition: false)
+2025-11-26T10:23:22.074+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Adjusting stock for product ID: 27 by 50 (addition: false)
+2025-11-26T10:23:22.080+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.082+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.084+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to create product: New Product
+2025-11-26T10:23:22.084+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Creating new product with SKU: TEST-001
+2025-11-26T10:23:22.085+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id from products p1_0 where p1_0.sku=? fetch first ? rows only
+2025-11-26T10:23:22.092+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.093+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.095+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get product by ID: 29
+2025-11-26T10:23:22.096+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching product with ID: 29
+2025-11-26T10:23:22.102+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.104+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.105+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to check stock availability for product ID: 30, quantity: 50
+2025-11-26T10:23:22.111+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.113+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.114+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to adjust stock for product ID: 31 by 50 (addition: true)
+2025-11-26T10:23:22.115+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Adjusting stock for product ID: 31 by 50 (addition: true)
+2025-11-26T10:23:22.115+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Stock adjusted successfully for product ID: 31. New quantity: 150
+2025-11-26T10:23:22.122+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.123+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.125+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to search products with term: Test
+2025-11-26T10:23:22.125+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Searching products with term: Test
+2025-11-26T10:23:22.131+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where lower(p1_0.name) like lower(('%'||?||'%')) escape '' or lower(p1_0.description) like lower(('%'||?||'%')) escape ''
+2025-11-26T10:23:22.141+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.143+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to update product with ID: 999
+2025-11-26T10:23:22.143+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Updating product with ID: 999
+2025-11-26T10:23:22.143+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.id=?
+2025-11-26T10:23:22.150+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.165+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.167+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.168+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get products needing reorder
+2025-11-26T10:23:22.168+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching products needing reorder
+2025-11-26T10:23:22.170+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.quantity<=p1_0.reorder_level and p1_0.status='ACTIVE'
+2025-11-26T10:23:22.176+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.178+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.179+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.180+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get active products
+2025-11-26T10:23:22.180+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching active products
+2025-11-26T10:23:22.182+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.status=?
+2025-11-26T10:23:22.189+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.190+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.192+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to get product by SKU: TEST-001
+2025-11-26T10:23:22.192+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Fetching product with SKU: TEST-001
+2025-11-26T10:23:22.194+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0 where p1_0.sku=?
+2025-11-26T10:23:22.201+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.202+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.204+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to check if product ID: 37 needs reorder
+2025-11-26T10:23:22.209+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : select p1_0.id,p1_0.category,p1_0.created_at,p1_0.description,p1_0.name,p1_0.price,p1_0.quantity,p1_0.reorder_level,p1_0.sku,p1_0.status,p1_0.updated_at from products p1_0
+2025-11-26T10:23:22.211+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : insert into products (category,created_at,description,name,price,quantity,reorder_level,sku,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+2025-11-26T10:23:22.212+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.controller.ProductController       : REST request to delete product with ID: 38
+2025-11-26T10:23:22.213+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Deleting product with ID: 38
+2025-11-26T10:23:22.213+05:30  INFO 4743 --- [inventory-management] [           main] c.i.i.service.ProductService             : Product marked as discontinued with ID: 38
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m20[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 s -- in com.iiitb.inventorymanagement.controller.[1mProductControllerIntegrationTest[m
+[[1;34mINFO[m] Running com.iiitb.inventorymanagement.[1mInventoryManagementApplicationTests[m
+2025-11-26T10:23:22.218+05:30  INFO 4743 --- [inventory-management] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.iiitb.inventorymanagement.InventoryManagementApplicationTests]: InventoryManagementApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-26T10:23:22.222+05:30  INFO 4743 --- [inventory-management] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.iiitb.inventorymanagement.InventoryManagementApplication for test class com.iiitb.inventorymanagement.InventoryManagementApplicationTests
+2025-11-26T10:23:22.225+05:30  INFO 4743 --- [inventory-management] [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.4.12)
+
+2025-11-26T10:23:22.244+05:30  INFO 4743 --- [inventory-management] [           main] .i.i.InventoryManagementApplicationTests : Starting InventoryManagementApplicationTests using Java 17.0.16 with PID 4743 (started by joel in /home/joel/Desktop/IIITB/Software_Testing/inventory-management)
+2025-11-26T10:23:22.244+05:30 DEBUG 4743 --- [inventory-management] [           main] .i.i.InventoryManagementApplicationTests : Running with Spring Boot v3.4.12, Spring v6.2.14
+2025-11-26T10:23:22.244+05:30  INFO 4743 --- [inventory-management] [           main] .i.i.InventoryManagementApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T10:23:22.348+05:30  INFO 4743 --- [inventory-management] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-26T10:23:22.355+05:30  INFO 4743 --- [inventory-management] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 3 JPA repository interfaces.
+2025-11-26T10:23:22.419+05:30  INFO 4743 --- [inventory-management] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-26T10:23:22.420+05:30  INFO 4743 --- [inventory-management] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-26T10:23:22.427+05:30  INFO 4743 --- [inventory-management] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-26T10:23:22.428+05:30  INFO 4743 --- [inventory-management] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-11-26T10:23:22.429+05:30  INFO 4743 --- [inventory-management] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:testdb user=SA
+2025-11-26T10:23:22.429+05:30  INFO 4743 --- [inventory-management] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-11-26T10:23:22.429+05:30  WARN 4743 --- [inventory-management] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-26T10:23:22.430+05:30  INFO 4743 --- [inventory-management] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-26T10:23:22.479+05:30  INFO 4743 --- [inventory-management] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-26T10:23:22.480+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    drop table if exists order_items cascade 
+Hibernate: 
+    drop table if exists order_items cascade 
+2025-11-26T10:23:22.482+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    drop table if exists orders cascade 
+Hibernate: 
+    drop table if exists orders cascade 
+2025-11-26T10:23:22.482+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    drop table if exists products cascade 
+Hibernate: 
+    drop table if exists products cascade 
+2025-11-26T10:23:22.483+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    drop table if exists stock_transactions cascade 
+Hibernate: 
+    drop table if exists stock_transactions cascade 
+2025-11-26T10:23:22.484+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    create table order_items (
+        quantity integer not null check (quantity>=1),
+        subtotal numeric(10,2) not null,
+        unit_price numeric(10,2) not null,
+        id bigint generated by default as identity,
+        order_id bigint not null,
+        product_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table order_items (
+        quantity integer not null check (quantity>=1),
+        subtotal numeric(10,2) not null,
+        unit_price numeric(10,2) not null,
+        id bigint generated by default as identity,
+        order_id bigint not null,
+        product_id bigint not null,
+        primary key (id)
+    )
+2025-11-26T10:23:22.485+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    create table orders (
+        total_amount numeric(10,2) not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) not null,
+        customer_email varchar(255) not null,
+        customer_name varchar(255) not null,
+        order_number varchar(255) not null unique,
+        status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','SHIPPED') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table orders (
+        total_amount numeric(10,2) not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) not null,
+        customer_email varchar(255) not null,
+        customer_name varchar(255) not null,
+        order_number varchar(255) not null unique,
+        status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','SHIPPED') not null,
+        primary key (id)
+    )
+2025-11-26T10:23:22.486+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    create table products (
+        price numeric(10,2) not null,
+        quantity integer not null check (quantity>=0),
+        reorder_level integer not null check (reorder_level>=0),
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) not null,
+        name varchar(100) not null unique,
+        description varchar(500),
+        category varchar(255) not null,
+        sku varchar(255) not null unique,
+        status enum ('ACTIVE','DISCONTINUED','INACTIVE') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table products (
+        price numeric(10,2) not null,
+        quantity integer not null check (quantity>=0),
+        reorder_level integer not null check (reorder_level>=0),
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) not null,
+        name varchar(100) not null unique,
+        description varchar(500),
+        category varchar(255) not null,
+        sku varchar(255) not null unique,
+        status enum ('ACTIVE','DISCONTINUED','INACTIVE') not null,
+        primary key (id)
+    )
+2025-11-26T10:23:22.488+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    create table stock_transactions (
+        quantity integer not null check (quantity>=1),
+        id bigint generated by default as identity,
+        product_id bigint not null,
+        transaction_date timestamp(6) not null,
+        notes varchar(500),
+        performed_by varchar(255) not null,
+        type enum ('ADJUSTMENT','RETURN','STOCK_IN','STOCK_OUT') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table stock_transactions (
+        quantity integer not null check (quantity>=1),
+        id bigint generated by default as identity,
+        product_id bigint not null,
+        transaction_date timestamp(6) not null,
+        notes varchar(500),
+        performed_by varchar(255) not null,
+        type enum ('ADJUSTMENT','RETURN','STOCK_IN','STOCK_OUT') not null,
+        primary key (id)
+    )
+2025-11-26T10:23:22.489+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    alter table if exists order_items 
+       add constraint FKbioxgbv59vetrxe0ejfubep1w 
+       foreign key (order_id) 
+       references orders
+Hibernate: 
+    alter table if exists order_items 
+       add constraint FKbioxgbv59vetrxe0ejfubep1w 
+       foreign key (order_id) 
+       references orders
+2025-11-26T10:23:22.490+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    alter table if exists order_items 
+       add constraint FKocimc7dtr037rh4ls4l95nlfi 
+       foreign key (product_id) 
+       references products
+Hibernate: 
+    alter table if exists order_items 
+       add constraint FKocimc7dtr037rh4ls4l95nlfi 
+       foreign key (product_id) 
+       references products
+2025-11-26T10:23:22.491+05:30 DEBUG 4743 --- [inventory-management] [           main] org.hibernate.SQL                        : 
+    alter table if exists stock_transactions 
+       add constraint FK9qbjlda0gjdsmqn7bkhii6bb0 
+       foreign key (product_id) 
+       references products
+Hibernate: 
+    alter table if exists stock_transactions 
+       add constraint FK9qbjlda0gjdsmqn7bkhii6bb0 
+       foreign key (product_id) 
+       references products
+2025-11-26T10:23:22.492+05:30  INFO 4743 --- [inventory-management] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26T10:23:22.587+05:30  WARN 4743 --- [inventory-management] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-26T10:23:22.660+05:30  INFO 4743 --- [inventory-management] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-26T10:23:22.679+05:30  INFO 4743 --- [inventory-management] [           main] .i.i.InventoryManagementApplicationTests : Started InventoryManagementApplicationTests in 0.454 seconds (process running for 8.221)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m1[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.466 s -- in com.iiitb.inventorymanagement.[1mInventoryManagementApplicationTests[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 94, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  14.535 s
+[[1;34mINFO[m] Finished at: 2025-11-26T10:23:22+05:30
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
